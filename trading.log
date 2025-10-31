@@ -1,0 +1,43 @@
+2025-10-12 16:46:07,292 - INFO - ==============================================
+2025-10-12 16:46:07,292 - INFO -            Starting Trading Bot               
+2025-10-12 16:46:07,292 - INFO - ==============================================
+2025-10-12 16:46:07,881 - INFO - Broker session generated successfully!
+2025-10-12 16:46:07,881 - INFO - --- Starting new strategy check ---
+2025-10-12 16:46:08,029 - INFO - Cycle complete. Sleeping for 24 hours.
+2025-10-12 16:52:49,456 - INFO - ==============================================
+2025-10-12 16:52:49,456 - INFO -            Starting Trading Bot               
+2025-10-12 16:52:49,456 - INFO - ==============================================
+2025-10-12 16:52:49,929 - INFO - Broker session generated successfully!
+2025-10-12 16:52:49,929 - INFO - --- Starting new strategy check ---
+2025-10-12 16:52:49,929 - INFO - Searching for 'RELIANCE' in 'instruments.json'...
+2025-10-12 16:52:50,059 - INFO - SUCCESS: Found instrument. Token: None, Symbol: RELIANCE-EQ
+2025-10-12 16:52:50,068 - INFO - Cycle complete. Sleeping for 24 hours.
+2025-10-12 17:10:12,434 - INFO - ==============================================
+2025-10-12 17:10:12,434 - INFO -            Starting Trading Bot               
+2025-10-12 17:10:12,434 - INFO - ==============================================
+2025-10-12 17:10:13,239 - INFO - Broker session generated successfully!
+2025-10-12 17:10:13,239 - INFO - --- Starting new strategy check ---
+2025-10-12 17:10:13,240 - INFO - Searching for 'RELIANCE' in 'instruments.json'...
+2025-10-12 17:10:13,378 - INFO - SUCCESS: Found instrument. Token: 2885, Symbol: RELIANCE-EQ
+2025-10-12 17:10:14,770 - INFO - BUY SIGNAL. Entry: 1381.70, SL: 1354.07, Qty: 36
+2025-10-12 17:10:14,771 - INFO - Cycle complete. Sleeping for 24 hours.
+2025-10-12 18:31:59,493 - INFO - ==============================================
+2025-10-12 18:31:59,493 - INFO -            Starting Trading Bot               
+2025-10-12 18:31:59,493 - INFO - ==============================================
+2025-10-12 18:32:00,344 - INFO - Broker session generated successfully!
+2025-10-12 18:32:00,344 - INFO - --- Starting new strategy check ---
+2025-10-12 18:32:00,345 - INFO - Searching for 'RELIANCE' in 'instruments.json'...
+2025-10-12 18:32:00,488 - INFO - SUCCESS: Found instrument. Token: 2885, Symbol: RELIANCE-EQ
+2025-10-12 18:32:00,699 - INFO - In position. LTP: 1381.70, SL: 1354.07, TP: 1450.79
+2025-10-12 18:32:01,573 - INFO - No new signal. Holding current state (In Position: True).
+2025-10-12 18:32:01,573 - INFO - Cycle complete. Sleeping for 24 hours.
+2025-10-12 21:30:46,313 - INFO - ==============================================
+2025-10-12 21:30:46,313 - INFO -            Starting Trading Bot               
+2025-10-12 21:30:46,313 - INFO - ==============================================
+2025-10-12 21:30:47,268 - INFO - Broker session generated successfully!
+2025-10-12 21:30:47,269 - INFO - --- Starting new strategy check ---
+2025-10-12 21:30:47,270 - INFO - Searching for 'RELIANCE' in 'instruments.json'...
+2025-10-12 21:30:47,406 - INFO - SUCCESS: Found instrument. Token: 2885, Symbol: RELIANCE-EQ
+2025-10-12 21:30:47,692 - INFO - In position. LTP: 1381.70, SL: 1354.07, TP: 1450.79
+2025-10-12 21:30:49,505 - INFO - No new signal. Holding current state (In Position: True).
+2025-10-12 21:30:49,505 - INFO - Cycle complete. Sleeping for 24 hours.

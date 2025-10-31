@@ -1,0 +1,15 @@
+# For fetching historical stock data
+yfinance
+
+# Core data analysis and manipulation
+pandas
+numpy
+
+# For plotting charts and results
+matplotlib
+
+# Angel One SmartAPI client
+smartapi-python
+
+# For generating Time-based One-Time Passwords (TOTP)
+pyotp
